@@ -1,0 +1,20 @@
+rootProject.name = 'ms-persona'
+
+// Domain
+include ':domain:model'
+include ':domain:usecase'
+
+// Infrastructure - Entry Points
+include ':infrastructure:entry-points:api-rest'
+
+// Infrastructure - Driven Adapters
+include ':infrastructure:driven-adapters:jpa-repository'
+
+// Application
+include ':applications:app-service'
+
+project(':domain:model').projectDir = file('domain/model')
+project(':domain:usecase').projectDir = file('domain/usecase')
+project(':infrastructure:entry-points:api-rest').projectDir = file('infrastructure/entry-points/api-rest')
+project(':infrastructure:driven-adapters:jpa-repository').projectDir = file('infrastructure/driven-adapters/jpa-repository')
+project(':applications:app-service').projectDir = file('applications/app-service')
