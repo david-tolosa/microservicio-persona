@@ -8,6 +8,7 @@ import org.springframework.data.jpa.repository.config.EnableJpaRepositories;
 @SpringBootApplication(scanBasePackages = "co.com.pragma")
 @EntityScan(basePackages = "co.com.pragma.jpa.entity")
 @EnableJpaRepositories(basePackages = "co.com.pragma.jpa.repository")
+
 public class MainApplication {
 
     public static void main(String[] args) {
